@@ -1,0 +1,1334 @@
+[2026-03-06 02:53:46] === Начало выполнения pay.php ===
+[2026-03-06 02:53:46] POST данные: Array
+(
+    [pay_now] => 
+)
+
+[2026-03-06 02:53:47] === Начало выполнения pay.php ===
+[2026-03-06 02:53:47] POST данные: Array
+(
+    [pay_now] => 
+)
+
+[2026-03-06 02:53:48] === Начало выполнения pay.php ===
+[2026-03-06 02:53:48] POST данные: Array
+(
+    [pay_now] => 
+)
+
+[2026-03-06 02:53:48] === Начало выполнения pay.php ===
+[2026-03-06 02:53:48] POST данные: Array
+(
+    [pay_now] => 
+)
+
+[2026-03-06 02:53:48] === Начало выполнения pay.php ===
+[2026-03-06 02:53:48] POST данные: Array
+(
+    [pay_now] => 
+)
+
+[2026-03-06 02:53:48] === Начало выполнения pay.php ===
+[2026-03-06 02:53:48] POST данные: Array
+(
+    [pay_now] => 
+)
+
+[2026-03-06 02:53:49] === Начало выполнения pay.php ===
+[2026-03-06 02:53:49] POST данные: Array
+(
+    [pay_now] => 
+)
+
+[2026-03-06 02:53:49] === Начало выполнения pay.php ===
+[2026-03-06 02:53:49] POST данные: Array
+(
+    [pay_now] => 
+)
+
+[2026-03-06 02:54:14] === Начало выполнения pay.php ===
+[2026-03-06 02:54:14] POST данные: Array
+(
+    [pay_now] => 
+)
+
+[2026-03-06 02:54:14] === Начало выполнения pay.php ===
+[2026-03-06 02:54:14] POST данные: Array
+(
+    [pay_now] => 
+)
+
+[2026-03-06 10:32:55] === Начало выполнения pay.php ===
+[2026-03-06 10:32:55] POST данные: Array
+(
+)
+
+[06-Mar-2026 10:32:55 Europe/Moscow] PHP Warning:  Undefined variable $userId in C:\OSPanel\domains\localhost\podpiskahab\pay.php on line 114
+[2026-03-06 10:33:14] === Начало выполнения pay.php ===
+[2026-03-06 10:33:14] POST данные: Array
+(
+)
+
+[06-Mar-2026 10:33:14 Europe/Moscow] PHP Warning:  Undefined variable $userId in C:\OSPanel\domains\localhost\podpiskahab\pay.php on line 114
+[2026-03-06 10:33:14] === Начало выполнения pay.php ===
+[2026-03-06 10:33:14] POST данные: Array
+(
+)
+
+[06-Mar-2026 10:33:14 Europe/Moscow] PHP Warning:  Undefined variable $userId in C:\OSPanel\domains\localhost\podpiskahab\pay.php on line 114
+[2026-03-06 10:33:15] === Начало выполнения pay.php ===
+[2026-03-06 10:33:15] POST данные: Array
+(
+    [pay_now] => 
+)
+
+[2026-03-06 10:33:24] === Начало выполнения pay.php ===
+[2026-03-06 10:33:24] POST данные: Array
+(
+    [pay_now] => 
+)
+
+[2026-03-06 10:33:27] === Начало выполнения pay.php ===
+[2026-03-06 10:33:27] POST данные: Array
+(
+    [pay_now] => 
+)
+
+[2026-03-06 10:49:59] === Начало выполнения pay.php ===
+[2026-03-06 10:49:59] POST данные: Array
+(
+    [pay_now] => 
+)
+
+[2026-03-06 10:50:00] === Начало выполнения pay.php ===
+[2026-03-06 10:50:00] POST данные: Array
+(
+    [pay_now] => 
+)
+
+[2026-03-06 10:50:34] === Начало выполнения pay.php ===
+[2026-03-06 10:50:34] POST данные: Array
+(
+    [pay_now] => 
+)
+
+[2026-03-06 10:50:35] === Начало выполнения pay.php ===
+[2026-03-06 10:50:35] POST данные: Array
+(
+    [pay_now] => 
+)
+
+[2026-03-06 10:50:36] === Начало выполнения pay.php ===
+[2026-03-06 10:50:36] POST данные: Array
+(
+    [pay_now] => 
+)
+
+[2026-03-06 10:50:36] === Начало выполнения pay.php ===
+[2026-03-06 10:50:36] POST данные: Array
+(
+    [pay_now] => 
+)
+
+[2026-03-06 10:56:04] === Начало выполнения pay.php ===
+[2026-03-06 10:56:04] POST данные: Array
+(
+    [pay_now] => 
+)
+
+[2026-03-06 10:56:05] === Начало выполнения pay.php ===
+[2026-03-06 10:56:05] POST данные: Array
+(
+    [pay_now] => 
+)
+
+[2026-03-06 10:56:06] === Начало выполнения pay.php ===
+[2026-03-06 10:56:06] POST данные: Array
+(
+    [pay_now] => 
+)
+
+[2026-03-06 10:56:07] === Начало выполнения pay.php ===
+[2026-03-06 10:56:07] POST данные: Array
+(
+    [pay_now] => 
+)
+
+[2026-03-06 11:04:38] === Начало выполнения pay.php ===
+[2026-03-06 11:04:38] POST данные: Array
+(
+    [pay_now] => 
+)
+
+[06-Mar-2026 11:04:38 Europe/Moscow] PHP Warning:  Undefined variable $total in C:\OSPanel\domains\localhost\podpiskahab\pay.php on line 120
+[06-Mar-2026 11:04:38 Europe/Moscow] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\OSPanel\domains\localhost\podpiskahab\pay.php on line 120
+[06-Mar-2026 11:04:38 Europe/Moscow] PHP Warning:  Undefined variable $total in C:\OSPanel\domains\localhost\podpiskahab\pay.php on line 147
+[06-Mar-2026 11:04:38 Europe/Moscow] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\OSPanel\domains\localhost\podpiskahab\pay.php on line 147
+[06-Mar-2026 11:04:38 Europe/Moscow] PHP Warning:  Undefined variable $total in C:\OSPanel\domains\localhost\podpiskahab\pay.php on line 152
+[06-Mar-2026 11:04:38 Europe/Moscow] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\OSPanel\domains\localhost\podpiskahab\pay.php on line 152
+[2026-03-06 11:05:23] === Начало выполнения pay.php ===
+[2026-03-06 11:05:23] POST данные: Array
+(
+    [pay_now] => 
+)
+
+[06-Mar-2026 11:05:23 Europe/Moscow] PHP Warning:  Undefined variable $total in C:\OSPanel\domains\localhost\podpiskahab\pay.php on line 120
+[06-Mar-2026 11:05:23 Europe/Moscow] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\OSPanel\domains\localhost\podpiskahab\pay.php on line 120
+[06-Mar-2026 11:05:23 Europe/Moscow] PHP Warning:  Undefined variable $total in C:\OSPanel\domains\localhost\podpiskahab\pay.php on line 147
+[06-Mar-2026 11:05:23 Europe/Moscow] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\OSPanel\domains\localhost\podpiskahab\pay.php on line 147
+[06-Mar-2026 11:05:23 Europe/Moscow] PHP Warning:  Undefined variable $total in C:\OSPanel\domains\localhost\podpiskahab\pay.php on line 152
+[06-Mar-2026 11:05:23 Europe/Moscow] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\OSPanel\domains\localhost\podpiskahab\pay.php on line 152
+[2026-03-06 11:05:31] === Начало выполнения pay.php ===
+[2026-03-06 11:05:31] POST данные: Array
+(
+    [pay_now] => 
+)
+
+[2026-03-06 11:05:33] === Начало выполнения pay.php ===
+[2026-03-06 11:05:33] POST данные: Array
+(
+    [pay_now] => 
+)
+
+[2026-03-06 11:05:34] === Начало выполнения pay.php ===
+[2026-03-06 11:05:34] POST данные: Array
+(
+    [pay_now] => 
+)
+
+[2026-03-06 11:05:35] === Начало выполнения pay.php ===
+[2026-03-06 11:05:35] POST данные: Array
+(
+    [pay_now] => 
+)
+
+[2026-03-06 11:05:35] === Начало выполнения pay.php ===
+[2026-03-06 11:05:35] POST данные: Array
+(
+    [pay_now] => 
+)
+
+[2026-03-06 11:05:35] === Начало выполнения pay.php ===
+[2026-03-06 11:05:35] POST данные: Array
+(
+    [pay_now] => 
+)
+
+[2026-03-06 11:05:35] === Начало выполнения pay.php ===
+[2026-03-06 11:05:35] POST данные: Array
+(
+    [pay_now] => 
+)
+
+[2026-03-06 11:05:35] === Начало выполнения pay.php ===
+[2026-03-06 11:05:35] POST данные: Array
+(
+    [pay_now] => 
+)
+
+[2026-03-06 11:05:43] === Начало выполнения pay.php ===
+[2026-03-06 11:05:43] POST данные: Array
+(
+    [pay_now] => 
+)
+
+[06-Mar-2026 11:05:43 Europe/Moscow] PHP Warning:  Undefined variable $total in C:\OSPanel\domains\localhost\podpiskahab\pay.php on line 117
+[06-Mar-2026 11:05:43 Europe/Moscow] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\OSPanel\domains\localhost\podpiskahab\pay.php on line 117
+[06-Mar-2026 11:05:43 Europe/Moscow] PHP Warning:  Undefined variable $total in C:\OSPanel\domains\localhost\podpiskahab\pay.php on line 144
+[06-Mar-2026 11:05:43 Europe/Moscow] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\OSPanel\domains\localhost\podpiskahab\pay.php on line 144
+[06-Mar-2026 11:05:43 Europe/Moscow] PHP Warning:  Undefined variable $total in C:\OSPanel\domains\localhost\podpiskahab\pay.php on line 149
+[06-Mar-2026 11:05:43 Europe/Moscow] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\OSPanel\domains\localhost\podpiskahab\pay.php on line 149
+[2026-03-06 11:06:11] === Начало выполнения pay.php ===
+[2026-03-06 11:06:11] POST данные: Array
+(
+    [pay_now] => 
+)
+
+[06-Mar-2026 11:06:11 Europe/Moscow] PHP Warning:  Undefined variable $total in C:\OSPanel\domains\localhost\podpiskahab\pay.php on line 120
+[06-Mar-2026 11:06:11 Europe/Moscow] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\OSPanel\domains\localhost\podpiskahab\pay.php on line 120
+[06-Mar-2026 11:06:11 Europe/Moscow] PHP Warning:  Undefined variable $total in C:\OSPanel\domains\localhost\podpiskahab\pay.php on line 147
+[06-Mar-2026 11:06:11 Europe/Moscow] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\OSPanel\domains\localhost\podpiskahab\pay.php on line 147
+[06-Mar-2026 11:06:11 Europe/Moscow] PHP Warning:  Undefined variable $total in C:\OSPanel\domains\localhost\podpiskahab\pay.php on line 152
+[06-Mar-2026 11:06:11 Europe/Moscow] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\OSPanel\domains\localhost\podpiskahab\pay.php on line 152
+[2026-03-06 11:06:34] === Начало выполнения pay.php ===
+[2026-03-06 11:06:34] POST данные: Array
+(
+    [pay_now] => 
+)
+
+[06-Mar-2026 11:06:34 Europe/Moscow] PHP Warning:  Undefined variable $total in C:\OSPanel\domains\localhost\podpiskahab\pay.php on line 120
+[06-Mar-2026 11:06:34 Europe/Moscow] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\OSPanel\domains\localhost\podpiskahab\pay.php on line 120
+[06-Mar-2026 11:06:34 Europe/Moscow] PHP Warning:  Undefined variable $total in C:\OSPanel\domains\localhost\podpiskahab\pay.php on line 147
+[06-Mar-2026 11:06:34 Europe/Moscow] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\OSPanel\domains\localhost\podpiskahab\pay.php on line 147
+[06-Mar-2026 11:06:34 Europe/Moscow] PHP Warning:  Undefined variable $total in C:\OSPanel\domains\localhost\podpiskahab\pay.php on line 152
+[06-Mar-2026 11:06:34 Europe/Moscow] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\OSPanel\domains\localhost\podpiskahab\pay.php on line 152
+[2026-03-06 11:17:46] === Начало выполнения pay.php ===
+[2026-03-06 11:17:46] POST данные: Array
+(
+    [pay_now] => 
+)
+
+[06-Mar-2026 11:17:46 Europe/Moscow] PHP Fatal error:  Cannot redeclare write_log() (previously declared in C:\OSPanel\domains\localhost\podpiskahab\pay.php:13) in C:\OSPanel\domains\localhost\podpiskahab\pay.php on line 123
+[2026-03-06 11:19:55] === Начало выполнения pay.php ===
+[2026-03-06 11:19:55] POST данные: Array
+(
+    [pay_now] => 
+)
+
+[2026-03-06 11:19:57] === Начало выполнения pay.php ===
+[2026-03-06 11:19:57] POST данные: Array
+(
+    [pay_now] => 
+)
+
+[2026-03-06 11:19:58] === Начало выполнения pay.php ===
+[2026-03-06 11:19:58] POST данные: Array
+(
+    [pay_now] => 
+)
+
+[2026-03-06 11:19:59] === Начало выполнения pay.php ===
+[2026-03-06 11:19:59] POST данные: Array
+(
+    [pay_now] => 
+)
+
+[2026-03-06 11:35:57] === Начало выполнения pay.php ===
+[2026-03-06 11:35:57] POST данные: Array
+(
+    [pay_now] => 
+)
+
+[06-Mar-2026 11:35:57 Europe/Moscow] === sendPurchaseReceipt ВЫЗВАНА ===
+[06-Mar-2026 11:35:57 Europe/Moscow] Email: ksdydggd@gmail.com | Total: 799 | Подписок: 1
+[06-Mar-2026 11:35:57 Europe/Moscow] SMTP Debug: SERVER -> CLIENT: 220 smtp.gmail.com ESMTP 2adb3069b0e04-5a13d08617csm215391e87.71 - gsmtp
+
+[06-Mar-2026 11:35:57 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: EHLO localhost
+
+[06-Mar-2026 11:35:57 Europe/Moscow] SMTP Debug: SERVER -> CLIENT: 250-smtp.gmail.com at your service, [78.85.218.243]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+[06-Mar-2026 11:35:57 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: STARTTLS
+
+[06-Mar-2026 11:35:57 Europe/Moscow] SMTP Debug: SERVER -> CLIENT: 220 2.0.0 Ready to start TLS
+
+[06-Mar-2026 11:35:57 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: EHLO localhost
+
+[06-Mar-2026 11:35:57 Europe/Moscow] SMTP Debug: SERVER -> CLIENT: 250-smtp.gmail.com at your service, [78.85.218.243]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+[06-Mar-2026 11:35:57 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: AUTH LOGIN
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: [credentials hidden]
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: [credentials hidden]
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: SERVER -> CLIENT: 235 2.7.0 Accepted
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: MAIL FROM:<ksdydggd@gmail.com>
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: SERVER -> CLIENT: 250 2.1.0 OK 2adb3069b0e04-5a13d08617csm215391e87.71 - gsmtp
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: RCPT TO:<ksdydggd@gmail.com>
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: SERVER -> CLIENT: 250 2.1.5 OK 2adb3069b0e04-5a13d08617csm215391e87.71 - gsmtp
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: DATA
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: SERVER -> CLIENT: 354 Go ahead 2adb3069b0e04-5a13d08617csm215391e87.71 - gsmtp
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: Date: Fri, 6 Mar 2026 11:35:57 +0300
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: To: =?UTF-8?B?0JrQu9C40LXQvdGC?= <ksdydggd@gmail.com>
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: From: =?UTF-8?B?0J/QvtC00L/QuNGB0LrQsNCl0LDQsQ==?= <ksdydggd@gmail.com>
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: Subject: =?UTF-8?B?0J/QvtC00YLQstC10YDQttC00LXQvdC40LUg0L7Qv9C70LDRgtGLIOKAlCA=?=
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:  =?UTF-8?B?0J/QvtC00L/QuNGB0LrQsNCl0LDQsQ==?=
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: Message-ID: <NZzNTRCEbHIeJBKADyqv9DEBEVNrzU54Pqd7mFw3K0@localhost>
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: X-Mailer: PHPMailer 7.0.2 (https://github.com/PHPMailer/PHPMailer)
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: MIME-Version: 1.0
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: Content-Type: multipart/alternative;
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:  boundary="b1=_NZzNTRCEbHIeJBKADyqv9DEBEVNrzU54Pqd7mFw3K0"
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: Content-Transfer-Encoding: 8bit
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: --b1=_NZzNTRCEbHIeJBKADyqv9DEBEVNrzU54Pqd7mFw3K0
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: Content-Type: text/plain; charset=UTF-8
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: Content-Transfer-Encoding: 8bit
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:         
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:         
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:         
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             Спасибо за покупку!
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             Мы получили оплату подписок (демо-режим).
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                 
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     Сервис
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     Тариф
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     Цена
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                 
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                 
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     Netflix
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     Standard
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     799 ₽
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                 
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                 
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     Итого
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     799 ₽
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                 
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             Дата: 06.03.2026 11:35
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             Следующее списание планируется на: 10.04.2026
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             Это тестовое письмо. Реальной оплаты не производилось.
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:         
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:         
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: --b1=_NZzNTRCEbHIeJBKADyqv9DEBEVNrzU54Pqd7mFw3K0
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: Content-Type: text/html; charset=UTF-8
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: Content-Transfer-Encoding: 8bit
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:         <html>
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:         <head><meta charset="utf-8"></head>
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:         <body style="font-family:Arial,sans-serif; color:#333; line-height:1.6;">
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             <h2>Спасибо за покупку!</h2>
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             <p>Мы получили оплату подписок (демо-режим).</p>
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             <table border="1" cellpadding="10" cellspacing="0" style="border-collapse:collapse; width:100%; max-width:600px;">
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                 <tr style="background:#f5f5f5;">
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     <th>Сервис</th>
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     <th>Тариф</th>
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     <th>Цена</th>
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                 </tr>
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                 <tr>
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     <td>Netflix</td>
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     <td>Standard</td>
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     <td style="text-align:right;">799 ₽</td>
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                 </tr>
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                 <tr style="font-weight:bold; background:#e6f7ff;">
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     <td colspan="2">Итого</td>
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     <td style="text-align:right;">799 ₽</td>
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                 </tr>
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             </table>
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             <p><strong>Дата:</strong> 06.03.2026 11:35</p>
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             <p>Следующее списание планируется на: 10.04.2026</p>
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             <hr style="border:0; border-top:1px solid #eee;">
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             <small style="color:#777;">Это тестовое письмо. Реальной оплаты не производилось.</small>
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:         </body>
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:         </html>
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: --b1=_NZzNTRCEbHIeJBKADyqv9DEBEVNrzU54Pqd7mFw3K0--
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:35:58 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: .
+
+[06-Mar-2026 11:35:59 Europe/Moscow] SMTP Debug: SERVER -> CLIENT: 250 2.0.0 OK  1772786159 2adb3069b0e04-5a13d08617csm215391e87.71 - gsmtp
+
+[06-Mar-2026 11:35:59 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: QUIT
+
+[06-Mar-2026 11:35:59 Europe/Moscow] SMTP Debug: SERVER -> CLIENT: 221 2.0.0 closing connection 2adb3069b0e04-5a13d08617csm215391e87.71 - gsmtp
+
+[2026-03-06 11:37:37] === Начало выполнения pay.php ===
+[2026-03-06 11:37:37] POST данные: Array
+(
+    [pay_now] => 
+)
+
+[06-Mar-2026 11:37:37 Europe/Moscow] === sendPurchaseReceipt ВЫЗВАНА ===
+[06-Mar-2026 11:37:37 Europe/Moscow] Email: ksdydggd@gmail.com | Total: 799 | Подписок: 1
+[06-Mar-2026 11:37:37 Europe/Moscow] SMTP Debug: SERVER -> CLIENT: 220 smtp.gmail.com ESMTP 2adb3069b0e04-5a13d02b44csm214313e87.24 - gsmtp
+
+[06-Mar-2026 11:37:37 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: EHLO localhost
+
+[06-Mar-2026 11:37:37 Europe/Moscow] SMTP Debug: SERVER -> CLIENT: 250-smtp.gmail.com at your service, [78.85.218.243]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+[06-Mar-2026 11:37:37 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: STARTTLS
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: SERVER -> CLIENT: 220 2.0.0 Ready to start TLS
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: EHLO localhost
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: SERVER -> CLIENT: 250-smtp.gmail.com at your service, [78.85.218.243]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: AUTH LOGIN
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: [credentials hidden]
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: [credentials hidden]
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: SERVER -> CLIENT: 235 2.7.0 Accepted
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: MAIL FROM:<ksdydggd@gmail.com>
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: SERVER -> CLIENT: 250 2.1.0 OK 2adb3069b0e04-5a13d02b44csm214313e87.24 - gsmtp
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: RCPT TO:<ksdydggd@gmail.com>
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: SERVER -> CLIENT: 250 2.1.5 OK 2adb3069b0e04-5a13d02b44csm214313e87.24 - gsmtp
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: DATA
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: SERVER -> CLIENT: 354 Go ahead 2adb3069b0e04-5a13d02b44csm214313e87.24 - gsmtp
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: Date: Fri, 6 Mar 2026 11:37:37 +0300
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: To: =?UTF-8?B?0JrQu9C40LXQvdGC?= <ksdydggd@gmail.com>
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: From: =?UTF-8?B?0J/QvtC00L/QuNGB0LrQsNCl0LDQsQ==?= <ksdydggd@gmail.com>
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: Subject: =?UTF-8?B?0J/QvtC00YLQstC10YDQttC00LXQvdC40LUg0L7Qv9C70LDRgtGLIOKAlCA=?=
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:  =?UTF-8?B?0J/QvtC00L/QuNGB0LrQsNCl0LDQsQ==?=
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: Message-ID: <cPoWCfdc1gpgboq5u3qIiGN6vko5jZGEvjHEcNFQYc@localhost>
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: X-Mailer: PHPMailer 7.0.2 (https://github.com/PHPMailer/PHPMailer)
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: MIME-Version: 1.0
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: Content-Type: multipart/alternative;
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:  boundary="b1=_cPoWCfdc1gpgboq5u3qIiGN6vko5jZGEvjHEcNFQYc"
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: Content-Transfer-Encoding: 8bit
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: --b1=_cPoWCfdc1gpgboq5u3qIiGN6vko5jZGEvjHEcNFQYc
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: Content-Type: text/plain; charset=UTF-8
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: Content-Transfer-Encoding: 8bit
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:         
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:         
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:         
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             Спасибо за покупку!
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             Мы получили оплату подписок (демо-режим).
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                 
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     Сервис
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     Тариф
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     Цена
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                 
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                 
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     Netflix
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     Standard
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     799 ₽
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                 
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                 
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     Итого
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     799 ₽
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                 
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             Дата: 06.03.2026 11:37
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             Следующее списание планируется на: 10.04.2026
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             Это тестовое письмо. Реальной оплаты не производилось.
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:         
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:         
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: --b1=_cPoWCfdc1gpgboq5u3qIiGN6vko5jZGEvjHEcNFQYc
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: Content-Type: text/html; charset=UTF-8
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: Content-Transfer-Encoding: 8bit
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:         <html>
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:         <head><meta charset="utf-8"></head>
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:         <body style="font-family:Arial,sans-serif; color:#333; line-height:1.6;">
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             <h2>Спасибо за покупку!</h2>
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             <p>Мы получили оплату подписок (демо-режим).</p>
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             <table border="1" cellpadding="10" cellspacing="0" style="border-collapse:collapse; width:100%; max-width:600px;">
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                 <tr style="background:#f5f5f5;">
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     <th>Сервис</th>
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     <th>Тариф</th>
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     <th>Цена</th>
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                 </tr>
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                 <tr>
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     <td>Netflix</td>
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     <td>Standard</td>
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     <td style="text-align:right;">799 ₽</td>
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                 </tr>
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                 <tr style="font-weight:bold; background:#e6f7ff;">
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     <td colspan="2">Итого</td>
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     <td style="text-align:right;">799 ₽</td>
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                 </tr>
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             </table>
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             <p><strong>Дата:</strong> 06.03.2026 11:37</p>
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             <p>Следующее списание планируется на: 10.04.2026</p>
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             <hr style="border:0; border-top:1px solid #eee;">
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             <small style="color:#777;">Это тестовое письмо. Реальной оплаты не производилось.</small>
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:         </body>
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:         </html>
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: --b1=_cPoWCfdc1gpgboq5u3qIiGN6vko5jZGEvjHEcNFQYc--
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:37:38 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: .
+
+[06-Mar-2026 11:37:39 Europe/Moscow] SMTP Debug: SERVER -> CLIENT: 250 2.0.0 OK  1772786259 2adb3069b0e04-5a13d02b44csm214313e87.24 - gsmtp
+
+[06-Mar-2026 11:37:39 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: QUIT
+
+[06-Mar-2026 11:37:39 Europe/Moscow] SMTP Debug: SERVER -> CLIENT: 221 2.0.0 closing connection 2adb3069b0e04-5a13d02b44csm214313e87.24 - gsmtp
+
+[2026-03-06 11:37:55] === Начало выполнения pay.php ===
+[2026-03-06 11:37:55] POST данные: Array
+(
+)
+
+[2026-03-06 11:42:12] === Начало выполнения pay.php ===
+[2026-03-06 11:42:12] POST данные: Array
+(
+)
+
+[2026-03-06 11:42:14] === Начало выполнения pay.php ===
+[2026-03-06 11:42:14] POST данные: Array
+(
+    [pay_now] => 
+)
+
+[06-Mar-2026 11:42:14 Europe/Moscow] === sendPurchaseReceipt ВЫЗВАНА ===
+[06-Mar-2026 11:42:14 Europe/Moscow] Email: ksdydggd@gmail.com | Total: 799 | Подписок: 1
+[06-Mar-2026 11:42:14 Europe/Moscow] SMTP Debug: SERVER -> CLIENT: 220 smtp.gmail.com ESMTP 38308e7fff4ca-38a4204ca61sm1092741fa.36 - gsmtp
+
+[06-Mar-2026 11:42:14 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: EHLO localhost
+
+[06-Mar-2026 11:42:14 Europe/Moscow] SMTP Debug: SERVER -> CLIENT: 250-smtp.gmail.com at your service, [78.85.218.243]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+[06-Mar-2026 11:42:14 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: STARTTLS
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: SERVER -> CLIENT: 220 2.0.0 Ready to start TLS
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: EHLO localhost
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: SERVER -> CLIENT: 250-smtp.gmail.com at your service, [78.85.218.243]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: AUTH LOGIN
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: [credentials hidden]
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: [credentials hidden]
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: SERVER -> CLIENT: 235 2.7.0 Accepted
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: MAIL FROM:<ksdydggd@gmail.com>
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: SERVER -> CLIENT: 250 2.1.0 OK 38308e7fff4ca-38a4204ca61sm1092741fa.36 - gsmtp
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: RCPT TO:<ksdydggd@gmail.com>
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: SERVER -> CLIENT: 250 2.1.5 OK 38308e7fff4ca-38a4204ca61sm1092741fa.36 - gsmtp
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: DATA
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: SERVER -> CLIENT: 354 Go ahead 38308e7fff4ca-38a4204ca61sm1092741fa.36 - gsmtp
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: Date: Fri, 6 Mar 2026 11:42:14 +0300
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: To: =?UTF-8?B?0JrQu9C40LXQvdGC?= <ksdydggd@gmail.com>
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: From: =?UTF-8?B?0J/QvtC00L/QuNGB0LrQsNCl0LDQsQ==?= <ksdydggd@gmail.com>
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: Subject: =?UTF-8?B?0J/QvtC00YLQstC10YDQttC00LXQvdC40LUg0L7Qv9C70LDRgtGLIOKAlCA=?=
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:  =?UTF-8?B?0J/QvtC00L/QuNGB0LrQsNCl0LDQsQ==?=
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: Message-ID: <oS3OFoYXa46jmgQ2Uajxhd78IHByb8QhM9oBBhAgE@localhost>
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: X-Mailer: PHPMailer 7.0.2 (https://github.com/PHPMailer/PHPMailer)
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: MIME-Version: 1.0
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: Content-Type: multipart/alternative;
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:  boundary="b1=_oS3OFoYXa46jmgQ2Uajxhd78IHByb8QhM9oBBhAgE"
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: Content-Transfer-Encoding: 8bit
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: --b1=_oS3OFoYXa46jmgQ2Uajxhd78IHByb8QhM9oBBhAgE
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: Content-Type: text/plain; charset=UTF-8
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: Content-Transfer-Encoding: 8bit
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:         
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:         
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:         
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             Спасибо за покупку!
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             Мы получили оплату подписок (демо-режим).
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                 
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     Сервис
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     Тариф
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     Цена
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                 
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                 
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     Netflix
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     Standard
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     799 ₽
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                 
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                 
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     Итого
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     799 ₽
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                 
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             Дата: 06.03.2026 11:42
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             Следующее списание планируется на: 10.04.2026
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             Это тестовое письмо. Реальной оплаты не производилось.
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:         
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:         
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: --b1=_oS3OFoYXa46jmgQ2Uajxhd78IHByb8QhM9oBBhAgE
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: Content-Type: text/html; charset=UTF-8
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: Content-Transfer-Encoding: 8bit
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:         <html>
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:         <head><meta charset="utf-8"></head>
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:         <body style="font-family:Arial,sans-serif; color:#333; line-height:1.6;">
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             <h2>Спасибо за покупку!</h2>
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             <p>Мы получили оплату подписок (демо-режим).</p>
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             <table border="1" cellpadding="10" cellspacing="0" style="border-collapse:collapse; width:100%; max-width:600px;">
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                 <tr style="background:#f5f5f5;">
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     <th>Сервис</th>
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     <th>Тариф</th>
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     <th>Цена</th>
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                 </tr>
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                 <tr>
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     <td>Netflix</td>
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     <td>Standard</td>
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     <td style="text-align:right;">799 ₽</td>
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                 </tr>
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                 <tr style="font-weight:bold; background:#e6f7ff;">
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     <td colspan="2">Итого</td>
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     <td style="text-align:right;">799 ₽</td>
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                 </tr>
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             </table>
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             <p><strong>Дата:</strong> 06.03.2026 11:42</p>
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             <p>Следующее списание планируется на: 10.04.2026</p>
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             <hr style="border:0; border-top:1px solid #eee;">
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             <small style="color:#777;">Это тестовое письмо. Реальной оплаты не производилось.</small>
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:         </body>
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:         </html>
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: --b1=_oS3OFoYXa46jmgQ2Uajxhd78IHByb8QhM9oBBhAgE--
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:42:15 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: .
+
+[06-Mar-2026 11:42:16 Europe/Moscow] SMTP Debug: SERVER -> CLIENT: 250 2.0.0 OK  1772786536 38308e7fff4ca-38a4204ca61sm1092741fa.36 - gsmtp
+
+[06-Mar-2026 11:42:16 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: QUIT
+
+[06-Mar-2026 11:42:16 Europe/Moscow] SMTP Debug: SERVER -> CLIENT: 221 2.0.0 closing connection 38308e7fff4ca-38a4204ca61sm1092741fa.36 - gsmtp
+
+[2026-03-06 11:42:35] === Начало выполнения pay.php ===
+[2026-03-06 11:42:35] POST данные: Array
+(
+)
+
+[2026-03-06 11:43:03] === Начало выполнения pay.php ===
+[2026-03-06 11:43:03] POST данные: Array
+(
+    [pay_now] => 
+)
+
+[06-Mar-2026 11:43:03 Europe/Moscow] === sendPurchaseReceipt ВЫЗВАНА ===
+[06-Mar-2026 11:43:03 Europe/Moscow] Email: ksdydggd@gmail.com | Total: 799 | Подписок: 1
+[06-Mar-2026 11:43:04 Europe/Moscow] SMTP Debug: SERVER -> CLIENT: 220 smtp.gmail.com ESMTP 38308e7fff4ca-38a42026993sm1050281fa.22 - gsmtp
+
+[06-Mar-2026 11:43:04 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: EHLO localhost
+
+[06-Mar-2026 11:43:04 Europe/Moscow] SMTP Debug: SERVER -> CLIENT: 250-smtp.gmail.com at your service, [78.85.218.243]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+[06-Mar-2026 11:43:04 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: STARTTLS
+
+[06-Mar-2026 11:43:04 Europe/Moscow] SMTP Debug: SERVER -> CLIENT: 220 2.0.0 Ready to start TLS
+
+[06-Mar-2026 11:43:04 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: EHLO localhost
+
+[06-Mar-2026 11:43:04 Europe/Moscow] SMTP Debug: SERVER -> CLIENT: 250-smtp.gmail.com at your service, [78.85.218.243]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+[06-Mar-2026 11:43:04 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: AUTH LOGIN
+
+[06-Mar-2026 11:43:04 Europe/Moscow] SMTP Debug: SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+[06-Mar-2026 11:43:04 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: [credentials hidden]
+[06-Mar-2026 11:43:04 Europe/Moscow] SMTP Debug: SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+[06-Mar-2026 11:43:04 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: [credentials hidden]
+[06-Mar-2026 11:43:04 Europe/Moscow] SMTP Debug: SERVER -> CLIENT: 235 2.7.0 Accepted
+
+[06-Mar-2026 11:43:04 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: MAIL FROM:<ksdydggd@gmail.com>
+
+[06-Mar-2026 11:43:04 Europe/Moscow] SMTP Debug: SERVER -> CLIENT: 250 2.1.0 OK 38308e7fff4ca-38a42026993sm1050281fa.22 - gsmtp
+
+[06-Mar-2026 11:43:04 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: RCPT TO:<ksdydggd@gmail.com>
+
+[06-Mar-2026 11:43:04 Europe/Moscow] SMTP Debug: SERVER -> CLIENT: 250 2.1.5 OK 38308e7fff4ca-38a42026993sm1050281fa.22 - gsmtp
+
+[06-Mar-2026 11:43:04 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: DATA
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: SERVER -> CLIENT: 354 Go ahead 38308e7fff4ca-38a42026993sm1050281fa.22 - gsmtp
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: Date: Fri, 6 Mar 2026 11:43:03 +0300
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: To: =?UTF-8?B?0JrQu9C40LXQvdGC?= <ksdydggd@gmail.com>
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: From: =?UTF-8?B?0J/QvtC00L/QuNGB0LrQsNCl0LDQsQ==?= <ksdydggd@gmail.com>
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: Subject: =?UTF-8?B?0J/QvtC00YLQstC10YDQttC00LXQvdC40LUg0L7Qv9C70LDRgtGLIOKAlCA=?=
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:  =?UTF-8?B?0J/QvtC00L/QuNGB0LrQsNCl0LDQsQ==?=
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: Message-ID: <UVbhsYtgRf3ok1yZ3O4EXd5QxCU2Swb6lZ1LdyEa0SY@localhost>
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: X-Mailer: PHPMailer 7.0.2 (https://github.com/PHPMailer/PHPMailer)
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: MIME-Version: 1.0
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: Content-Type: multipart/alternative;
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:  boundary="b1=_UVbhsYtgRf3ok1yZ3O4EXd5QxCU2Swb6lZ1LdyEa0SY"
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: Content-Transfer-Encoding: 8bit
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: --b1=_UVbhsYtgRf3ok1yZ3O4EXd5QxCU2Swb6lZ1LdyEa0SY
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: Content-Type: text/plain; charset=UTF-8
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: Content-Transfer-Encoding: 8bit
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:         
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:         
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:         
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             Спасибо за покупку!
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             Мы получили оплату подписок (демо-режим).
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                 
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     Сервис
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     Тариф
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     Цена
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                 
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                 
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     Netflix
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     Standard
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     799 ₽
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                 
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                 
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     Итого
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     799 ₽
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                 
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             Дата: 06.03.2026 11:43
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             Следующее списание планируется на: 10.04.2026
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             Это тестовое письмо. Реальной оплаты не производилось.
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:         
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:         
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: --b1=_UVbhsYtgRf3ok1yZ3O4EXd5QxCU2Swb6lZ1LdyEa0SY
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: Content-Type: text/html; charset=UTF-8
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: Content-Transfer-Encoding: 8bit
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:         <html>
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:         <head><meta charset="utf-8"></head>
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:         <body style="font-family:Arial,sans-serif; color:#333; line-height:1.6;">
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             <h2>Спасибо за покупку!</h2>
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             <p>Мы получили оплату подписок (демо-режим).</p>
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             <table border="1" cellpadding="10" cellspacing="0" style="border-collapse:collapse; width:100%; max-width:600px;">
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                 <tr style="background:#f5f5f5;">
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     <th>Сервис</th>
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     <th>Тариф</th>
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     <th>Цена</th>
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                 </tr>
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                 <tr>
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     <td>Netflix</td>
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     <td>Standard</td>
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     <td style="text-align:right;">799 ₽</td>
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                 </tr>
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                 <tr style="font-weight:bold; background:#e6f7ff;">
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     <td colspan="2">Итого</td>
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                     <td style="text-align:right;">799 ₽</td>
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:                 </tr>
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             </table>
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             <p><strong>Дата:</strong> 06.03.2026 11:43</p>
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             <p>Следующее списание планируется на: 10.04.2026</p>
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             <hr style="border:0; border-top:1px solid #eee;">
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:             <small style="color:#777;">Это тестовое письмо. Реальной оплаты не производилось.</small>
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:         </body>
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER:         </html>
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: --b1=_UVbhsYtgRf3ok1yZ3O4EXd5QxCU2Swb6lZ1LdyEa0SY--
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: 
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: .
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: SERVER -> CLIENT: 250 2.0.0 OK  1772786585 38308e7fff4ca-38a42026993sm1050281fa.22 - gsmtp
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: CLIENT -> SERVER: QUIT
+
+[06-Mar-2026 11:43:05 Europe/Moscow] SMTP Debug: SERVER -> CLIENT: 221 2.0.0 closing connection 38308e7fff4ca-38a42026993sm1050281fa.22 - gsmtp
+

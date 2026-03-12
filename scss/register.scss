@@ -1,0 +1,213 @@
+$bg: #0a0a0a;
+$card: #18181b;
+$text: #e4e4e7;
+$text-muted: #a1a1aa;
+$accent: #14b8a6;
+$border: #27272a;
+$radius: 24px;
+$font: 'Inter', system-ui, sans-serif;
+
+body {
+    background: $bg;
+    font-family: $font;
+    color: $text;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.register-card {
+    background: $card;
+    border: 1px solid $border;
+    border-radius: $radius;
+    padding: 3rem 2.5rem;
+    width: 100%;
+    max-width: 420px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    justify-content: center;
+    margin-bottom: 2rem;
+
+    .icon {
+        font-size: 2.5rem;
+        background: $accent;
+        width: 56px;
+        height: 56px;
+        border-radius: 16px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+    }
+
+    h1 {
+        font-size: 2rem;
+        font-weight: 700;
+        letter-spacing: -1px;
+    }
+}
+
+.title {
+    text-align: center;
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.error-messages {
+    background: rgba(239, 68, 68, 0.1);
+    border: 1px solid #ef4444;
+    border-radius: 12px;
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.error-item {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    color: #fca5a5;
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+
+    &:last-child {
+        margin-bottom: 0;
+    }
+
+    i {
+        flex-shrink: 0;
+    }
+}
+
+.form-group {
+    margin-bottom: 1.25rem;
+
+    label {
+        display: block;
+        margin-bottom: 8px;
+        font-size: 0.9rem;
+        color: $text-muted;
+    }
+}
+
+.input {
+    width: 100%;
+    background: #111113;
+    border: 1px solid $border;
+    border-radius: 16px;
+    padding: 12px 16px;
+    color: $text;
+    font-size: 0.95rem;
+    outline: none;
+    transition: all 0.2s;
+    box-sizing: border-box;
+
+    &:focus {
+        border-color: $accent;
+        box-shadow: 0 0 0 3px rgba(20, 184, 166, 0.15);
+    }
+}
+
+.btn {
+    width: 100%;
+    background: $accent;
+    color: white;
+    border: none;
+    padding: 16px;
+    border-radius: 16px;
+    font-size: 1.05rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 1rem;
+    transition: all 0.2s;
+
+    &:hover {
+        background: #0f766e;
+        transform: translateY(-2px);
+    }
+}
+
+.footer-text {
+    text-align: center;
+    margin-top: 2rem;
+    font-size: 0.95rem;
+    color: $text-muted;
+
+    a {
+        color: $accent;
+        text-decoration: none;
+    }
+}
+
+.checkbox {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 0.9rem;
+    color: $text-muted;
+    margin-top: 1rem;
+
+    input[type="checkbox"] {
+        appearance: none;
+        -webkit-appearance: none;
+        width: 18px;
+        height: 18px;
+        border-radius: 5px;
+        border: 1px solid rgba(20, 184, 166, 0.5);
+        background: rgba(255, 255, 255, 0.03);
+        cursor: pointer;
+        position: relative;
+        flex-shrink: 0;
+        margin-top: 2px;
+        transition: all 0.2s ease;
+
+        &:hover {
+            border-color: rgba(20, 184, 166, 0.8);
+        }
+
+        &:checked {
+            background: linear-gradient(135deg, #14b8a6 0%, #06b6d4 100%);
+            border-color: $accent;
+            box-shadow: 0 0 0 2px rgba(20, 184, 166, 0.2);
+        }
+
+        &:checked::after {
+            content: "";
+            position: absolute;
+            left: 6px;
+            top: 2px;
+            width: 4px;
+            height: 8px;
+            border: solid white;
+            border-width: 0 2px 2px 0;
+            transform: rotate(45deg);
+        }
+    }
+
+    label {
+        line-height: 1.35;
+    }
+
+    a {
+        color: $accent;
+    }
+}
+
+@media (max-width: 480px) {
+    .register-card {
+        padding: 2rem 1.5rem;
+        border-radius: 0;
+        min-height: 100vh;
+    }
+}
